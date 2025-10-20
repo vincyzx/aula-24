@@ -1,0 +1,75 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    height: 100vh;
+}
+#formProduto{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 90vh;
+    border-radius: 0rem 1rem 1rem 0rem;
+    width: 50vw;
+    padding: 4rem;
+    gap: 2rem;
+    background-image: url(https://www.pngarts.com/files/2/Orange-Abstract-Lines-Transparent-Images.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: bottom;
+}
+input{
+    width: 100%;
+    height: 3.5rem;
+    padding: 0rem 1rem;
+    border-radius: 10px;
+    border: solid 2.5px rgba(255, 126, 75, 0.4);
+    outline-color: rgb(255, 115, 60);
+}
+input::placeholder{
+    font-weight: 800;
+    color: rgb(0, 0, 0, 0.3);
+}
+button{
+    width: 100%;
+    height: 4rem;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    background-color: rgb(255, 103, 43);
+    color: white;
+    font-weight: 800;
+    font-size: 1.2rem;
+    transition: 0.3s;
+
+    &:hover{
+        background-color: rgb(221, 75, 26);
+    }
+}
+.banner{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 90vh;
+    width: 40vw;
+    background-color: rgb(255, 103, 43);
+    border-radius: 1rem 0rem 0rem 1rem;
+    background-image: url(https://capaobonito.sp.gov.br/wp-content/uploads/2022/04/277004294_5748326271850075_5993604580042256445_n.jpg);
+    background-size: cover;
+    background-position: center;
+}
+a{
+    color: orange;
+    transition: ease-in-out 0.2s;
+    font-size: 1.2rem;
+}
+a:hover{
+    color: rgb(255, 103, 43);
+}

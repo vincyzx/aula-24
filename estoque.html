@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estoque.css"> 
+    <title>Estoque de Produtos</title>
+</head>
+<body>
+    <div class="container-estoque">
+        <h1>Nosso Estoque</h1>
+        
+        <a href="index.html" class="btn-voltar">Voltar para o Cadastro</a>
+        
+        <table id="tabelaEstoque">
+            <thead>
+                <tr>
+                    <th>Nome</th>
+                    <th>Quantidade</th>
+                    <th>Valor Unitário (R$)</th>
+                    <th>Valor Total (R$)</th>
+                    <th>Ação</th> 
+                </tr>
+            </thead>
+            <tbody>
+                </tbody>
+        </table>
+
+        <p id="mensagemVazio" style="display:none;">O estoque está vazio. Cadastre um novo produto!</p>
+    </div>
+    
+    <script src="estoque.js"></script>
+</body>
+</html>
